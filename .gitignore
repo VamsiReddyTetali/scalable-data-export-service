@@ -1,0 +1,16 @@
+# Environment variables
+.env
+
+# Generated data files
+*.csv
+*.csv.gz
+/exports/
+
+# Python cache & virtual environments
+__pycache__/
+venv/
+.venv/
+
+# OS/Editor files
+.DS_Store
+.vscode/
